@@ -181,8 +181,8 @@ Currently exploring:
   2021 ──► Analyst
   2022 ──► Associate
   2023 ──► Senior Associate – Data Science / ML
-  2024 ──► Project Leader – Data Science / ML
-  2026 ──► Manager – Software Engineering          ◄── NOW
+  2024 ──► Project Leader – Data Science / ML. ◄── NOW
+          
 ```
 
 </div>
